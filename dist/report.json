@@ -429,11 +429,11 @@
     "URIBL_RED"
   ],
   "external_dependency_count": 37,
-  "generated_date": "2026-12-02",
-  "generated_utc": "2026-12-02T09:45:35Z",
+  "generated_date": "2026-12-03",
+  "generated_utc": "2026-12-03T14:08:14Z",
   "local_rules_sha256": "8e34b1e3d1162e5ee89f0a216bd6c75aaf4774becb54b3866ef25fd01a08ebec",
   "map_bytes": 742530,
-  "map_sha256": "b28c4f690efbffcc0cad8e45e25fd1251809f9778d5c1e51b31840bab48e6fa7",
+  "map_sha256": "90cc3ef4452f7321eeb999ca8a9126140b8735035f6dda75c2da2f1c644c7a7b",
   "omitted_directives": {
     "clear_uridnsbl_skip_domain": 2,
     "enlist_addrlist": 1,
@@ -752,7 +752,7 @@
       "header"
     ]
   },
-  "serial": "1796165122",
+  "serial": "1796231891",
   "source_bytes": 639235,
   "source_sha256": "cbdecbb6d1b2627e9c01c63821f36cf2489d632f2e06313d7e6b8688ab713dc6",
   "source_url": "https://mcgrail.com/downloads/KAM.cf",

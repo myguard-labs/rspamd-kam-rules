@@ -429,11 +429,11 @@
     "URIBL_RED"
   ],
   "external_dependency_count": 37,
-  "generated_date": "2026-12-11",
-  "generated_utc": "2026-12-11T04:59:31Z",
+  "generated_date": "2026-12-12",
+  "generated_utc": "2026-12-12T04:46:04Z",
   "local_rules_sha256": "8e34b1e3d1162e5ee89f0a216bd6c75aaf4774becb54b3866ef25fd01a08ebec",
-  "map_bytes": 749698,
-  "map_sha256": "9f2355051811f095262b0e1c71e48ea4a76820f57a4ff40fd48bb2e082cf6ca1",
+  "map_bytes": 749716,
+  "map_sha256": "821e3a802af110c12c4597c74b87661bdf6440a0694f5c3fda0aee5ca81a932e",
   "omitted_directives": {
     "clear_uridnsbl_skip_domain": 2,
     "enlist_addrlist": 1,
@@ -636,62 +636,62 @@
     },
     {
       "directive": "unsupported_body",
-      "line": 9628,
+      "line": 9631,
       "text": "body            GB_BADGSTORAGEURIS     eval:check_hashbl_bodyre('wild.pccc.com', 'raw/max=10/shuffle/md5', 'https?:\\/\\/(?:www\\.)?storage\\.googleapis\\.com\\/(.{2,32})\\/', '127.0.2.1')"
     },
     {
       "directive": "unsupported_header",
-      "line": 11891,
+      "line": 11894,
       "text": "header __RCVD_IN_HOSTKARMA eval:check_rbl('HOSTKARMA-lastexternal','hostkarma.junkemailfilter.com.')"
     },
     {
       "directive": "unsupported_header",
-      "line": 11895,
+      "line": 11898,
       "text": "header RCVD_IN_HOSTKARMA_W eval:check_rbl_sub('HOSTKARMA-lastexternal', '127.0.0.1')"
     },
     {
       "directive": "unsupported_header",
-      "line": 11900,
+      "line": 11903,
       "text": "header RCVD_IN_HOSTKARMA_BL eval:check_rbl_sub('HOSTKARMA-lastexternal', '127.0.0.2')"
     },
     {
       "directive": "unsupported_header",
-      "line": 11905,
+      "line": 11908,
       "text": "header RCVD_IN_HOSTKARMA_BR eval:check_rbl_sub('HOSTKARMA-lastexternal', '127.0.0.4')"
     },
     {
       "directive": "fns_ignore_dkim",
-      "line": 12032,
+      "line": 12035,
       "text": "fns_ignore_dkim linkedin.com googlegroups.com yahoogroups.com yahoogroups.de"
     },
     {
       "directive": "fns_ignore_headers",
-      "line": 12035,
+      "line": 12038,
       "text": "fns_ignore_headers List-Id List-Post Mailing-List X-Forwarded-For"
     },
     {
       "directive": "fns_add_addrlist",
-      "line": 12038,
+      "line": 12041,
       "text": "fns_add_addrlist   (GMAIL)  *@gmail.com *@googlemail.com"
     },
     {
       "directive": "unsupported_header",
-      "line": 12041,
+      "line": 12044,
       "text": "header   __PLUGIN_FROMNAME_SPOOF eval:check_fromname_spoof()"
     },
     {
       "directive": "unsupported_header",
-      "line": 12044,
+      "line": 12047,
       "text": "header   __PLUGIN_FROMNAME_EQUALS_TO eval:check_fromname_equals_to()"
     },
     {
       "directive": "util_rb_3tld",
-      "line": 12068,
+      "line": 12071,
       "text": "util_rb_3tld    ct.sendgrid.net"
     },
     {
       "directive": "util_rb_2tld",
-      "line": 12069,
+      "line": 12072,
       "text": "util_rb_2tld    page.link"
     }
   ],
@@ -752,9 +752,9 @@
       "header"
     ]
   },
-  "serial": "1796915896",
-  "source_bytes": 646677,
-  "source_sha256": "b39aa798686d3e6786e939ddc151d949f107826fe6091093050417c7ef274eb0",
+  "serial": "1797032196",
+  "source_bytes": 646915,
+  "source_sha256": "823e3514ae40054d83a92e28c366ac3ca59bdf80b34da6ec072dbc3bc0924b96",
   "source_url": "https://mcgrail.com/downloads/KAM.cf",
   "unexpanded_tag_rule_count": 10,
   "unexpanded_tag_rules": [
